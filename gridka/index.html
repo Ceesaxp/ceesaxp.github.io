@@ -502,7 +502,7 @@
         </div>
         <div class="feature">
           <div class="feature-title">🔄 Column Sorting</div>
-          <div class="feature-desc">Click to sort, Shift+click for multi-column sort. Type-aware ordering for text, numbers, and dates.</div>
+          <div class="feature-desc">Option+click a header to sort, Shift+Option+click for multi-column sort. Type-aware ordering for text, numbers, and dates.</div>
         </div>
         <div class="feature">
           <div class="feature-title">🔍 Filtering</div>
@@ -529,8 +529,20 @@
           <div class="feature-desc">Open multiple files in tabs within a single window. Compare datasets side by side.</div>
         </div>
         <div class="feature">
+          <div class="feature-title">📋 Copy as Table</div>
+          <div class="feature-desc">Select rows and press ⌃⌘C to copy them as tab-separated text, with or without headers. Pastes straight into Numbers, Excel or Google Sheets as a clean range.</div>
+        </div>
+        <div class="feature">
+          <div class="feature-title">🔗 Clickable Links</div>
+          <div class="feature-desc">Optionally ⌘-click http and https values to open them in your browser. Off by default; plain clicks still select and edit.</div>
+        </div>
+        <div class="feature">
+          <div class="feature-title">🎛️ Display Settings</div>
+          <div class="feature-desc">Show headers exactly as written in the file, switch cells to a monospaced font, and pick number and date formats.</div>
+        </div>
+        <div class="feature">
           <div class="feature-title">👁️ Quick Look</div>
-          <div class="feature-desc">Preview CSV files right in Finder via the Quick Look extension. Press Space, see data.</div>
+          <div class="feature-desc">Preview CSV and TSV files right in Finder via the Quick Look extension. Press Space, see data.</div>
         </div>
       </div>
     </section>
@@ -549,11 +561,16 @@
           <tr><td><kbd>⌘G</kbd> / <kbd>⇧⌘G</kbd></td><td>Find next / previous</td></tr>
           <tr><td><kbd>⌘C</kbd></td><td>Copy cell value</td></tr>
           <tr><td><kbd>⇧⌘C</kbd></td><td>Copy entire row</td></tr>
+          <tr><td><kbd>⌥⌘C</kbd></td><td>Copy column (visible rows)</td></tr>
+          <tr><td><kbd>⌃⌘C</kbd> / <kbd>⌃⇧⌘C</kbd></td><td>Copy selected rows as a table (without / with headers)</td></tr>
           <tr><td><kbd>⇧⌘D</kbd></td><td>Toggle detail pane</td></tr>
-          <tr><td><kbd>Click</kbd> header</td><td>Sort ascending / descending / clear</td></tr>
-          <tr><td><kbd>⇧ Click</kbd> header</td><td>Multi-column sort</td></tr>
+          <tr><td><kbd>Click</kbd> header</td><td>Select column</td></tr>
+          <tr><td><kbd>⌥ Click</kbd> header</td><td>Sort ascending / descending / clear</td></tr>
+          <tr><td><kbd>⇧⌥ Click</kbd> header</td><td>Add secondary sort column</td></tr>
           <tr><td><kbd>Right-click</kbd> header</td><td>Filter / hide column</td></tr>
           <tr><td><kbd>Double-click</kbd> divider</td><td>Auto-fit column width</td></tr>
+          <tr><td><kbd>Double-click</kbd> cell</td><td>Edit cell</td></tr>
+          <tr><td><kbd>⌘ Click</kbd> link</td><td>Open web link (when enabled in Settings)</td></tr>
           <tr><td><kbd>Drag &amp; drop</kbd></td><td>Open CSV by dragging onto window</td></tr>
         </tbody>
       </table>
@@ -569,8 +586,13 @@
           <a href="https://apps.apple.com/app/gridka/id6759612463" class="btn btn-secondary" target="_blank" rel="noopener" style="font-size:12px; padding:7px 14px; margin-top:4px;">Get on App Store →</a>
         </div>
         <div class="install-option">
+          <h3>🍺 Homebrew</h3>
+          <p>Install and update from the command line.</p>
+          <code>brew install --cask ceesaxp/tap/gridka</code>
+        </div>
+        <div class="install-option">
           <h3>📥 Direct Download</h3>
-          <p>Grab the latest <code>.zip</code> from GitHub Releases, unzip, and drag to <code>/Applications</code>.</p>
+          <p>Grab the latest signed and notarized <code>.dmg</code> from GitHub Releases, open it, and drag Gridka to <code>/Applications</code>.</p>
           <a href="https://github.com/Ceesaxp/gridka/releases" class="btn btn-secondary" target="_blank" rel="noopener" style="font-size:12px; padding:7px 14px; margin-top:4px;">Latest Release →</a>
         </div>
         <div class="install-option">
